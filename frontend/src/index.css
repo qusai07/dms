@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+/* Dark mode support */
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
